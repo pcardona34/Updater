@@ -1,0 +1,16 @@
+{
+    ApplicationDescription = "System Packages Updater";
+    ApplicationName = Updater;
+    ApplicationRelease = "0.3";
+    Authors = (
+	"Patrick CARDONA"
+    );
+    Copyright = "Copyright (C) 2026 - Agnostep Applications";
+    CopyrightDescription = "Released under the MIT License";
+    FullVersionID = "0.3.0";
+    NSExecutable = Updater;
+    NSIcon = "Upgrade.tiff";
+    NSPrincipalClass = NSApplication;
+    NSRole = Application;
+    GSHelpContentsFile = "Updater.help";
+}

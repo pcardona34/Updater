@@ -1,0 +1,13 @@
+/* Localizable strings for Updater */
+
+"Debian upgradable packages" = "Paquets Debian à mettre à jour";
+"Loading..." = "Chargement...";
+"Upgrade" = "Mettre à jour";
+"Close" = "Fermer";
+"List of Upgradable Packages:\n\n" = "Liste des paquets à mettre à jour:\n\n";
+
+"Upgrading Debian packages" = "Mise à jour des paquets Debian";
+/*"Close" = "Close"; */
+"Upgrading..." = "Mise à jour...";
+
+"Updater: System Info" = "Mise à jour: informations système";
