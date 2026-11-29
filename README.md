@@ -64,3 +64,9 @@ sudo -E make install
 From the main menu, execute `List Updates...` menuItem.
 
 Read also help within the app from `Info/Help...` menuItem.
+
+## FAQ
+
+**QUESTION**: is Updater useful to get updated Agnostep Native Applications?
+> **ANSWER**: No. Updater relies only on System Packages. On an Agnostep Desktop, never use System Packages to install any GNUstep related library, framework or application. Use instead [Agnostep Apps Manager](../../../agnostep-apps-manager).
+
