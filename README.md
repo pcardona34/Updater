@@ -25,7 +25,7 @@ It is a System Packages Updater with a GNUstep gui an Badge notification on the 
 
 #### Sucessfully tested
 
-- {octicons/approved} [Debian Trixie](https://www.debian.org/releases/trixie/).
+- [Debian Trixie](https://www.debian.org/releases/trixie/).
 
 > [!CAUTION]
 > Until now, only avaible for GNU/Linux and Debian Trixie.
