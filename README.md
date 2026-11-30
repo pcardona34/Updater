@@ -11,6 +11,10 @@ Read License in the root directory.
 
 It is a System Packages Updater with a GNUstep gui an Badge notification on the AppIcon.
 
+![Updates List](./Screenshots/Updater_1.png)
+
+[More screenshots](./Screenshots)
+
 ## Dependencies
 
 - You must have a GNUstep system correctly setup: see by example [Agnostep](../../../agnostep).
