@@ -228,9 +228,9 @@
     os = [self operatingSystem];
     NSLog(@"Operating  System: %@", os);
   
-    dockTile = [[NSDockTile alloc] init];  // We do not release to allow then updating
-    [dockTile setOwner: NSApp];
-   
+    // Use NSApp's dock tile so its content view is connected to the app icon.
+    dockTile = [[NSApp dockTile] retain];
+
     [self setCounterWithData];
     [self updateBadge: counter];
     
