@@ -42,7 +42,7 @@ If you want to adapt Updater to another context:
 
 ### Install Updater with Agnostep Apps Manager
 
-1. Run [agnostep-apps-manager](../../../agnostep-apps-manager]
+1. Run [agnostep-apps-manager](../../../agnostep-apps-manager)
 2. Select the category: *agnostep-applications*
 3. Select the application: *Updater*
 4. Read info.
